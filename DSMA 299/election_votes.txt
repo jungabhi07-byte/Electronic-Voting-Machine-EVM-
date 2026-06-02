@@ -1,0 +1,18 @@
+# Nepal PM Election Vote Log
+# File created: 2026-05-20 17:21:18
+# ==================================================
+
+[2026-05-20 17:22:23] Candidate #1: Khadga Prasad Oli (CPN-UML)
+[2026-05-20 17:22:47] Candidate #2: Sher Bahadur Deuba (Nepali Congress)
+[2026-05-20 17:22:54] Candidate #4: Rabi Lamichhane (Rastriya Swatantra Party)
+[2026-05-20 17:31:06] Candidate #7: NOTA (None of The Above)
+[2026-05-20 17:31:13] Candidate #7: NOTA (None of The Above)
+[2026-05-20 18:35:12] Candidate #1: Rabi Lamichhane (Rastriya Swatantra Party)
+[2026-05-20 18:35:22] Candidate #4: Khadga Prasad Oli (CPN-UML)
+[2026-05-20 18:35:32] Candidate #1: Rabi Lamichhane (Rastriya Swatantra Party)
+[2026-05-25 14:28:41] Candidate #1: Rabi Lamichhane (Rastriya Swatantra Party)
+[2026-05-31 16:09:20] Candidate #1: Rabi Lamichhane (Rastriya Swatantra Party)
+[2026-05-31 16:11:03] Candidate #7: NOTA (None of The Above)
+[2026-05-31 16:12:56] Candidate #7: NOTA (None of The Above)
+[2026-05-31 16:13:05] Candidate #1: Rabi Lamichhane (Rastriya Swatantra Party)
+[2026-06-01 07:32:41] Candidate #1: Rabi Lamichhane (Rastriya Swatantra Party)
